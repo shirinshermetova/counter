@@ -1,0 +1,22 @@
+body{
+    background-color: powderblue;
+    text-align: center;
+    font-family:'courley New', 'Courler' 'monospace';
+}
+button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+#decrement{
+    background-color:crimson ;
+
+}
+#reset{
+    background-color: blue;
+
+}
+#increment{
+    background-color: green;
+}
